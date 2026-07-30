@@ -31,7 +31,7 @@ npm run dev
 
 ## Demo
 
-Coming Soon
+https://skyline-weather-sooty.vercel.app/
 
 ## License
 
