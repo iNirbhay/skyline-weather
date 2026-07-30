@@ -1,0 +1,10 @@
+.search-section { margin: 1.5rem 0 1.75rem; position: relative; z-index: 1; }
+.weather-search { width: min(100%, 600px); margin: auto; padding: 7px 8px 7px 19px; display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,.72); border: 1px solid rgba(255,255,255,.24); border-radius: 22px; background: rgba(17, 25, 40, .3); box-shadow: 0 12px 40px rgba(0, 0, 0, .12); backdrop-filter: blur(18px); }
+.weather-search:focus-within { border-color: rgba(255,255,255,.68); box-shadow: 0 12px 42px rgba(0,0,0,.18), 0 0 0 3px rgba(255,255,255,.13); }
+.weather-search input { min-width: 0; flex: 1; color: #fff; background: transparent; border: 0; outline: 0; padding: 10px 0; font-size: 1rem; }
+.weather-search input::placeholder { color: rgba(255,255,255,.64); }
+.weather-search button { min-width: 112px; min-height: 48px; border: 0; border-radius: 16px; color: #172032; background: #fff; display: grid; place-items: center; font-weight: 700; transition: opacity .2s ease; }
+.weather-search button:disabled { cursor: wait; opacity: .72; }
+.weather-search button span { margin-left: 6px; }
+.search-error { width: min(100%, 600px); margin: 12px auto 0; padding: 11px 15px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 15px; color: #ffe5e5; background: rgba(91, 20, 35, .45); border: 1px solid rgba(255, 224, 224, .2); font-size: .88rem; }
+@media (max-width: 520px) { .search-section { margin-bottom: 2.25rem; } .weather-search { padding-left: 15px; border-radius: 18px; } .weather-search button { min-width: 52px; padding: 0 13px; } .weather-search button span { display: none; } }
