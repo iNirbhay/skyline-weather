@@ -1,16 +1,38 @@
-# React + Vite
+# Skyline Weather
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Skyline Weather is a modern weather dashboard built with React and OpenWeather API that provides real-time weather information with a clean, responsive interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Real-time weather by city
+- 24-hour forecast
+- 7-day forecast
+- Weather metrics (temperature, humidity, pressure, wind, visibility)
+- Sunrise & sunset
+- Responsive design
+- Smooth UI animations
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Material UI
+- Framer Motion
+- OpenWeather API
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/iNirbhay/skyline-weather.git
+cd skyline-weather
+npm install
+npm run dev
+```
+
+## Demo
+
+Coming Soon
+
+## License
+
+MIT
